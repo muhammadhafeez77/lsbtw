@@ -208,7 +208,7 @@ int main(int argc, char *argv[])
   printf("\n\n======\n");
   for (int i = 0; i < arr_size; i++)
   {
-    printf("%s\n", static_array[i]);
+    printf("%s  ", static_array[i]);
   }
 
   closedir(innerdir);
